@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animation.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <header>
+            <div class="header-inner header-flex">
+                <h1><a href="/"><img src="img/logo.svg" alt=""></a></h1>
+                <nav>
+                    <ul>
+                        <li><a href="#" class="btn btn-line">LINEで相談</a></li>
+                        <li><a href="#" class="btn btn-primary">今すぐ面談する</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- FVとしてのKVセクション -->
+
+        <section id="top" class="kv">
+            <div class="kv-bg">
+
+                <!-- 流れる背景文字：ここから -->
+                <div class="kv-marquee" aria-hidden="true">
+                    <!-- 上段 -->
+                    <div class="kv-marquee__track kv-marquee__track--top">
+                        <span>TORA PROJECT TORA PROJECT TORA PROJECT TORA PROJECT</span>
+                    </div>
+
+                    <!-- 下段 -->
+                    <div class="kv-marquee__track kv-marquee__track--bottom">
+                        <span>TORA PROJECT TORA PROJECT TORA PROJECT TORA PROJECT</span>
+                    </div>
+                </div>
+
+                <!-- 流れる背景文字：ここまで -->
+
+
+                <div class="kv-inner kv-flex">
+                    <div class="kv-text">
+                        <div class="kv-text-mainTop">
+                            <p>Web制作特化型オンラインスクール</p>
+                        </div>
+                        <h1><img src="img/mainCopy-1.svg" alt=""></h1>
+                        <div class="kv-text-main">
+                            <p><b>好きな時</b>に<b>好きな場所</b>で働ける。</p>
+                            <p><span>仕事に直結するスキルを身に付けたい方へ。</span></p>
+                        </div>
+
+                        <div class="kv-strong-bottom">
+                            <ul>
+                                <li class="kv-strong-price">
+                                    <span class="kv-strong-price-badge">
+                                        <img src="img/kv-strong-f-500.svg" alt="">
+                                    </span>
+                                    <img src="img/kv-strong-f.svg" alt="">
+                                </li>
+                                <li><img src="img/kv-strong-s.svg" alt=""></li>
+                                <li><img src="img/kv-strong-t.svg" alt=""></li>
+                            </ul>
+                            <div class="kv-img-subText">
+                                <img src="img/subText.svg" alt="">
+                            </div>
+                            <div class="kv-text-sub">
+                                <p>※全受講生を対象とした自社アンケート結果(2025年10月~2026年1月)</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="kv-img">
+                        <picture>
+                            <source media="(max-width: 768px)" srcset="img/sp_kv-img.svg">
+                            <img src="img/pc_kv-img.svg" alt="">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="subCopy">
+            <div class="subCopy-inner">
+                <img src="img/pc_subCopy.svg" alt="">
+            </div>
+        </section>
+
+        <section class="worry">
+            <div class="worry-inner">
+
+            </div>
+        </section>
+
+
+    </main>
+
+</body>
+
+</html>
